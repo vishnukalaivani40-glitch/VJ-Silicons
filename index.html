@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VJ SILICONS | Ideas to Chips &#128640; — Semiconductor &amp; VLSI Education</title>
+  <meta name="description" content="VJ Silicons empowers the next generation of engineers through Digital Electronics, VLSI Design, RTL Design, FPGA, semiconductor education, and practical innovation. Ideas to Chips." />
+  <meta name="keywords" content="VJ Silicons, Semiconductor Education, VLSI Design, Digital Electronics, RTL Design, Verilog, FPGA, DFT, SoC Verification, Vishnu L" />
+  <meta name="author" content="VJ Silicons — Vishnu L" />
+  <meta property="og:title" content="VJ SILICONS — From Fundamentals to the Future of Semiconductors" />
+  <meta property="og:description" content="Empowering engineers through Digital Electronics, VLSI Design, semiconductor education, and practical engineering innovation. Ideas to Chips." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#050B18" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main id="main">
+    <!-- ==================== 1. HERO ==================== -->
+    <section id="home" class="hero" aria-label="VJ Silicons Hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <canvas id="heroCircuitCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-container">
+        <div>
+          <div class="hero-logo-lockup">
+            <img src="assets/images/vj-silicons-mark.png" alt="VJ Silicons official emblem" class="hero-logo-img" />
+            <div class="hero-logo-meta">
+              <strong>VJ SILICONS</strong>
+              <span><i class="pulse-dot" aria-hidden="true"></i> Ideas to Chips &#128640;</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            FROM FUNDAMENTALS TO THE <span class="text-gradient">FUTURE OF SEMICONDUCTORS.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Empowering the next generation of engineers through Digital Electronics, VLSI Design,
+            semiconductor education, and practical engineering innovation.
+          </p>
+
+          <p class="hero-tagline-row">
+            <span>//</span>
+            <span>Ideas to Chips.</span>
+          </p>
+
+          <div class="hero-actions">
+            <a href="academy.html" class="btn btn-primary btn-lg">
+              EXPLORE ACADEMY
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd"/></svg>
+            </a>
+            <a href="#discover" class="btn btn-outline btn-lg">DISCOVER VJ SILICONS</a>
+          </div>
+        </div>
+
+        <aside class="hero-telemetry" aria-hidden="true">
+          <div class="float-chip-card">
+            <small>CLOCK // SYNC DOMAIN</small>
+            <strong>Digital &rarr; RTL &rarr; Silicon</strong>
+            <svg class="signal-mini" viewBox="0 0 200 24" fill="none">
+              <path d="M2 18H18V6H42V18H66V6H90V18H114V6H138V18H162V6H186V18H198" stroke="#00D4FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="float-chip-card">
+            <small>FLAGSHIP TRACK // VJS-101</small>
+            <strong>Digital Electronics</strong>
+            <p style="font-size:0.78rem; margin-top:4px; color:#aab6c5;">Logic Gates &bull; Timing &bull; FSMs</p>
+          </div>
+          <div class="float-chip-card">
+            <small>DESIGN SPECTRUM</small>
+            <strong>CMOS &bull; FPGA &bull; SoC</strong>
+            <p style="font-size:0.78rem; margin-top:4px; color:#aab6c5;">5-Stage Guided Progression</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container hero-spec-strip">
+        <div class="spec-grid">
+          <div class="spec-item">
+            <strong id="statCourseCount">10</strong>
+            <span>Structured Engineering Tracks</span>
+          </div>
+          <div class="spec-item">
+            <strong>5 Levels</strong>
+            <span>Interactive Semiconductor Roadmap</span>
+          </div>
+          <div class="spec-item">
+            <strong>10 Domains</strong>
+            <span>Technology Explorer Deep Dives</span>
+          </div>
+          <div class="spec-item">
+            <strong>RTL &rarr; GDSII</strong>
+            <span>Hands-On Practical Scope</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. COMPANY INTRODUCTION ==================== -->
+    <section id="discover" class="section section-grid-bg">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-media reveal">
+            <img src="assets/images/silicon-wafer.jpg" alt="Precision patterned semiconductor silicon wafer reflecting electric blue light" />
+            <div class="intro-media-caption">
+              <span><strong>VJ SILICONS</strong> &bull; Silicon Education</span>
+              <span>300 mm Die Architecture</span>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow">Discover VJ Silicons</span>
+            <h2 class="section-title">A serious platform built for <span class="text-gradient">future chipmakers.</span></h2>
+            <p class="section-lead">
+              Semiconductor engineering sits at the core of AI, mobile computing, automotive systems, and modern infrastructure.
+              VJ Silicons exists to make deep hardware knowledge structured, visual, and practically achievable—turning curious
+              students into confident digital, RTL, verification, FPGA, and VLSI engineers.
+            </p>
+
+            <div class="flow-strip" aria-label="Idea to chip workflow">
+              <span class="flow-step">Idea</span>
+              <span class="flow-arrow">&rarr;</span>
+              <span class="flow-step">Boolean Logic</span>
+              <span class="flow-arrow">&rarr;</span>
+              <span class="flow-step">Verilog RTL</span>
+              <span class="flow-arrow">&rarr;</span>
+              <span class="flow-step">Verification</span>
+              <span class="flow-arrow">&rarr;</span>
+              <span class="flow-step">Silicon</span>
+            </div>
+
+            <div class="intro-points">
+              <div class="intro-point">
+                <strong>Concept-First Rigor</strong>
+                <span>Clear engineering intuition grounded in timing, physics, and real hardware behavior.</span>
+              </div>
+              <div class="intro-point">
+                <strong>Modular Architecture</strong>
+                <span>Reusable course platform designed to grow seamlessly from fundamentals to SoC tape-out.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. WHAT WE DO ==================== -->
+    <section id="what-we-do" class="section section-alt">
+      <div class="ambient-orb" style="top:-120px; left:-140px;" aria-hidden="true"></div>
+      <div class="container" style="position:relative; z-index:1;">
+        <div class="section-head-center reveal">
+          <span class="eyebrow">What We Do</span>
+          <h2 class="section-title">Four pillars powering <span class="text-gradient">Ideas to Chips.</span></h2>
+          <p class="section-lead">
+            Combining structured education, semiconductor domain clarity, practical project innovation, and a connected engineering community.
+          </p>
+        </div>
+
+        <div class="pillars-grid" id="pillarsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. FEATURED COURSES / ACADEMY ==================== -->
+    <section id="academy" class="section section-grid-bg">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">VJ Silicons Academy</span>
+            <h2 class="section-title">Scalable <span class="text-gradient">course platform.</span></h2>
+            <p class="section-lead">
+              Every course features its own dedicated landing page with objectives, syllabus breakdown, practical labs, projects, resources, and enrollment enquiry.
+            </p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="academy.html" class="btn btn-primary btn-sm">View Full Catalog</a>
+          </div>
+        </div>
+
+        <div id="flagshipMount" class="reveal"></div>
+
+        <div class="toolbar reveal">
+          <div class="filter-pills" id="homeCourseFilters" role="tablist" aria-label="Filter courses">
+            <button type="button" class="pill-btn active" data-filter="all">All Tracks</button>
+            <button type="button" class="pill-btn" data-filter="Beginner">Beginner</button>
+            <button type="button" class="pill-btn" data-filter="Intermediate">Intermediate</button>
+            <button type="button" class="pill-btn" data-filter="Advanced">Advanced</button>
+          </div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="homeCourseSearch" class="search-input" placeholder="Search courses, topics, codes..." aria-label="Search courses" />
+          </div>
+        </div>
+
+        <div class="courses-grid" id="homeCoursesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. SEMICONDUCTOR TECHNOLOGIES ==================== -->
+    <section id="technologies" class="section section-alt">
+      <div class="ambient-orb cyan" style="bottom:-140px; right:-100px;" aria-hidden="true"></div>
+      <div class="container" style="position:relative; z-index:1;">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Technology Explorer</span>
+            <h2 class="section-title">Explore the layers of <span class="text-gradient">modern silicon.</span></h2>
+            <p class="section-lead">
+              Ten foundational semiconductor domains—from crystal energy bands and MOSFETs to nanometer EUV manufacturing and heterogeneous SoCs.
+            </p>
+          </div>
+          <div class="filter-pills" id="techFilters" role="tablist" aria-label="Filter technology domain">
+            <button type="button" class="pill-btn active" data-domain="all">All (10)</button>
+            <button type="button" class="pill-btn" data-domain="Devices & Materials">Devices</button>
+            <button type="button" class="pill-btn" data-domain="Circuit Design">Circuits</button>
+            <button type="button" class="pill-btn" data-domain="Architecture & Flows">RTL &amp; Flows</button>
+            <button type="button" class="pill-btn" data-domain="Platforms & Silicon">Platforms &amp; Fab</button>
+          </div>
+        </div>
+
+        <div class="tech-grid" id="techGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. INTERACTIVE LEARNING ROADMAP ==================== -->
+    <section id="roadmap" class="section section-grid-bg">
+      <div class="container">
+        <div class="section-head-center reveal">
+          <span class="eyebrow">Learning Pathways</span>
+          <h2 class="section-title">Interactive 5-stage <span class="text-gradient">semiconductor roadmap.</span></h2>
+          <p class="section-lead">
+            Progress systematically from Engineering Fundamentals to Advanced VLSI. Click any stage to inspect topics and check off milestones you have mastered (saved locally in your browser).
+          </p>
+        </div>
+
+        <div class="roadmap-summary-bar reveal">
+          <div>
+            <span class="mono text-cyan" style="font-size:0.74rem; letter-spacing:0.1em;">PERSONAL READINESS TRACKER</span>
+            <div style="font-family:var(--font-display); font-size:1.18rem; margin-top:2px;">
+              <strong id="roadmapDoneCount">0</strong> of <span id="roadmapTotalCount">22</span> core milestones completed
+            </div>
+          </div>
+          <div class="progress-track" aria-label="Roadmap completion progress">
+            <div class="progress-fill" id="roadmapProgressFill"></div>
+          </div>
+          <strong class="mono text-cyan" id="roadmapPctLabel" style="font-size:1.1rem;">0%</strong>
+        </div>
+
+        <div class="roadmap-rail reveal" id="roadmapRail" role="tablist" aria-label="Semiconductor Learning Levels"></div>
+        <div class="roadmap-detail-panel reveal" id="roadmapPanel"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. ENGINEERING PROJECTS ==================== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Engineering Showcase</span>
+            <h2 class="section-title">Projects that prove <span class="text-gradient">hardware fluency.</span></h2>
+            <p class="section-lead">
+              Starting with hands-on Digital Electronics mini projects and scaling through parameterized Verilog RTL, FPGA interfaces, CMOS/SRAM characterization, DFT, and a pipelined RISC-V SoC.
+            </p>
+          </div>
+          <div class="filter-pills" id="projectFilters" role="tablist" aria-label="Filter projects">
+            <button type="button" class="pill-btn active" data-cat="all">All Projects</button>
+            <button type="button" class="pill-btn" data-cat="Digital Electronics">Digital Mini</button>
+            <button type="button" class="pill-btn" data-cat="RTL Design">RTL</button>
+            <button type="button" class="pill-btn" data-cat="FPGA">FPGA</button>
+            <button type="button" class="pill-btn" data-cat="VLSI Design">VLSI / CMOS</button>
+            <button type="button" class="pill-btn" data-cat="DFT & Verification">DFT</button>
+            <button type="button" class="pill-btn" data-cat="Major Engineering">Major / SoC</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. INNOVATION & RESEARCH ==================== -->
+    <section id="innovation" class="section section-grid-bg">
+      <div class="container">
+        <div class="innovation-hero-split reveal">
+          <div>
+            <span class="eyebrow">Innovation &amp; Research</span>
+            <h2 class="section-title">Exploring tomorrow&rsquo;s <span class="text-gradient">silicon frontiers.</span></h2>
+            <p class="section-lead">
+              Beyond structured courses, VJ Silicons curates practical R&amp;D notes, open-source EDA sandboxes, clocking/metastability experiments, modular RISC-V teaching cores, and student hardware contributions.
+            </p>
+            <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="#contact" class="btn btn-primary btn-sm">Submit a Student Idea</a>
+              <a href="project.html?id=edge-ai-systolic-mac" class="btn btn-outline btn-sm">View AI MAC Prototype</a>
+            </div>
+          </div>
+          <div class="innovation-visual">
+            <img src="assets/images/innovation-lab.jpg" alt="Silicon photonics semiconductor test chip probed with blue optical waveguides" />
+          </div>
+        </div>
+
+        <div class="innovation-grid" id="innovationGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. FOUNDER INTRODUCTION ==================== -->
+    <section id="founder" class="section section-alt">
+      <div class="container">
+        <div class="founder-shell reveal">
+          <div class="founder-photo-wrap">
+            <img src="assets/images/founder-vishnu-l.jpg" alt="Vishnu L, Founder of VJ Silicons" />
+          </div>
+          <div>
+            <span class="eyebrow">Founder Introduction</span>
+            <h2 class="section-title">Vishnu L</h2>
+            <p class="mono text-cyan" style="font-size:0.84rem; margin-top:8px; letter-spacing:0.08em;">FOUNDER &bull; VJ SILICONS &bull; IDEAS TO CHIPS</p>
+            <blockquote class="founder-quote">
+              &ldquo;Strong fundamentals turn intimidating silicon systems into clear, buildable engineering ideas. VJ Silicons exists to give every motivated learner a structured bridge from logic gates to modern chip design.&rdquo;
+            </blockquote>
+            <p style="max-width:600px; font-size:0.98rem;">
+              Focused on simplifying Digital Electronics, Verilog RTL, and VLSI engineering through structured curricula, visual technical storytelling, and hands-on student innovation—building an accessible semiconductor ecosystem for the next generation.
+            </p>
+            <div style="margin-top:26px; display:flex; gap:12px; flex-wrap:wrap;" id="founderActions">
+              <a href="mailto:vjsilicons@gmail.com" class="btn btn-primary btn-sm">Email Vishnu L</a>
+              <a href="https://youtube.com/@vj_silicons" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Watch on YouTube</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. LATEST YOUTUBE CONTENT ==================== -->
+    <section id="youtube" class="section section-grid-bg">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Latest YouTube Content</span>
+            <h2 class="section-title">Visual lessons from <span class="text-gradient">@vj_silicons.</span></h2>
+            <p class="section-lead">
+              Technical explainers, Digital Electronics fundamentals, VLSI flow breakdowns, and MOSFET deep dives published on our official YouTube channel.
+            </p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="https://youtube.com/@vj_silicons" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Visit YouTube Channel</a>
+            <a href="https://www.instagram.com/vj_silicons/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Follow on Instagram</a>
+          </div>
+        </div>
+
+        <div class="videos-grid" id="videosGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 11. COMMUNITY ==================== -->
+    <section id="community" class="section section-alt">
+      <div class="container">
+        <div class="section-head-center reveal">
+          <span class="eyebrow">Community</span>
+          <h2 class="section-title">Building a network of <span class="text-gradient">silicon builders.</span></h2>
+          <p class="section-lead">
+            Connecting students, educators, and aspiring semiconductor engineers to learn faster, review real designs, and share innovation openly.
+          </p>
+        </div>
+
+        <div class="community-grid" id="communityGrid"></div>
+
+        <div class="community-cta-bar reveal">
+          <div>
+            <h3 style="font-size:1.38rem;">Ready to grow with VJ Silicons?</h3>
+            <p style="margin-top:6px; font-size:0.94rem;">Connect on YouTube and Instagram, or reach out directly to collaborate, host a campus session, or join study cohorts.</p>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;" id="communityActions">
+            <a href="https://www.instagram.com/vj_silicons/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Follow Instagram</a>
+            <a href="https://youtube.com/@vj_silicons" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Subscribe YouTube</a>
+            <a href="#contact" class="btn btn-outline btn-sm">Partner With Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 12. VISION & MISSION ==================== -->
+    <section id="vision" class="section section-grid-bg">
+      <div class="container">
+        <div class="section-head-center reveal">
+          <span class="eyebrow">Vision &amp; Mission</span>
+          <h2 class="section-title">Engineered for <span class="text-gradient">long-term impact.</span></h2>
+        </div>
+
+        <div class="vm-grid reveal">
+          <div class="vm-card">
+            <span class="badge badge-flagship">OUR VISION</span>
+            <h3>Democratize deep semiconductor mastery worldwide.</h3>
+            <p>
+              To become a trusted global semiconductor education and technology innovation brand—equipping millions of engineers to move confidently from foundational logic to designing the chips that power intelligent computing.
+            </p>
+          </div>
+          <div class="vm-card">
+            <span class="badge badge-level">OUR MISSION</span>
+            <h3>Simplify complexity without sacrificing rigor.</h3>
+            <p>
+              To deliver crystal-clear, structured, project-driven courses across Digital Electronics, RTL, Verification, FPGA, Physical Design, DFT, and SoCs—while fostering an active community that transforms bold ideas into real hardware.
+            </p>
+          </div>
+        </div>
+
+        <div class="principles-strip reveal">
+          <div class="principle-tile"><strong>01 // CLARITY</strong><span>Complex transistor and timing theory explained visually and intuitively.</span></div>
+          <div class="principle-tile"><strong>02 // RIGOR</strong><span>Accurate industry terminology, synthesizable RTL discipline, and real specs.</span></div>
+          <div class="principle-tile"><strong>03 // PRACTICE</strong><span>Every concept reinforced through labs, debugging, mini, and major projects.</span></div>
+          <div class="principle-tile"><strong>04 // SCALABILITY</strong><span>Modular platform built to expand with student portals, tools, and new tracks.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 13. CONTACT ==================== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">Contact VJ Silicons</span>
+            <h2 class="section-title">Start your <span class="text-gradient">silicon journey.</span></h2>
+            <p class="section-lead">
+              Enquire about flagship batches, syllabus guides, academic collaborations, workshops, or student innovation submissions.
+            </p>
+
+            <div style="margin-top:24px; border-radius:16px; overflow:hidden; border:1px solid rgba(0,212,255,0.22);">
+              <img src="assets/images/soc-chiplet.jpg" alt="Exploded 3D multi-chiplet SoC architecture" style="width:100%; aspect-ratio:16/9; object-fit:cover;" />
+            </div>
+
+            <div class="contact-channels">
+              <div class="channel-card">
+                <div>
+                  <small>OFFICIAL EMAIL</small>
+                  <strong><a href="mailto:vjsilicons@gmail.com">vjsilicons@gmail.com</a></strong>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" id="copyEmailBtn">Copy</button>
+              </div>
+              <a class="channel-card" href="https://youtube.com/@vj_silicons" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <small>YOUTUBE</small>
+                  <strong>youtube.com/@vj_silicons</strong>
+                </div>
+                <span class="mono text-cyan">&rarr;</span>
+              </a>
+              <a class="channel-card" href="https://www.instagram.com/vj_silicons/" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <small>INSTAGRAM</small>
+                  <strong>instagram.com/vj_silicons</strong>
+                </div>
+                <span class="mono text-cyan">&rarr;</span>
+              </a>
+              <a class="channel-card" href="https://www.linkedin.com/in/vishnu-l-4a26a4308" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <small>LINKEDIN</small>
+                  <strong>linkedin.com/in/vishnu-l-4a26a4308</strong>
+                </div>
+                <span class="mono text-cyan">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card form-card reveal">
+            <h3 style="font-size:1.38rem; margin-bottom:6px;">Send an Enquiry</h3>
+            <p style="font-size:0.88rem; margin-bottom:22px;">Validates instantly and prepares a direct message to <span class="mono text-cyan">vjsilicons@gmail.com</span>.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="cName">Full Name</label>
+                  <input id="cName" name="name" type="text" class="field-input" placeholder="Your name" required />
+                </div>
+                <div class="field">
+                  <label for="cEmail">Email Address</label>
+                  <input id="cEmail" name="email" type="email" class="field-input" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="cTopic">Enquiry Topic</label>
+                <select id="cTopic" name="topic" class="field-select">
+                  <option value="Digital Electronics Course Enquiry">Digital Electronics Course Enquiry</option>
+                  <option value="VLSI / RTL / Verification / FPGA Track">VLSI / RTL / Verification / FPGA Track</option>
+                  <option value="Student Project Submission">Student Project Submission</option>
+                  <option value="College Workshop / Collaboration">College Workshop / Collaboration</option>
+                  <option value="General Question">General Question</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cMessage">Message</label>
+                <textarea id="cMessage" name="message" class="field-textarea" placeholder="Tell us about your learning goals, background, or collaboration idea..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Prepare Message</button>
+              <div id="contactStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
